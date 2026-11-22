@@ -3,7 +3,7 @@
   "slug": "voiceatelier",
   "name": "VoiceAtelier — Voci gratuite pentru audiobook",
   "version": "2.2.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "427 voci neurale gratuite în 141 de limbi pentru audiobook. Catalog edge-tts + unelte profesionale.",
   "egress": [
     {
@@ -23,8 +23,8 @@
   "storageKeys": [
     "va_endpoint"
   ],
-  "sizeBytes": 1245563,
-  "sha256": "5203e6d14241af7dc45dcf694bdc1277844d49248c1b2fb89772a6af6429bde6",
+  "sizeBytes": 1245623,
+  "sha256": "ce6377f478ab03284eaebab6c2ab7fd581123d27d41783f9e8add36d7d8944bf",
   "csp": {
     "present": true,
     "directives": {
@@ -39,7 +39,8 @@
       "worker-src": "'self' blob:",
       "script-src": "'self' blob: sha256×7",
       "connect-src": "'self' https://alexio.tf",
-      "manifest-src": "'self'"
+      "manifest-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'self' https://alexio.tf"
