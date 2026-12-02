@@ -76,7 +76,7 @@ Descarregue `index.html` e abra-o no navegador. Os tipos de letra estão incluí
 
 ## Licença
 
-MIT — ver o ficheiro LICENSE
+Apache-2.0 — ver o ficheiro LICENSE
 
 ## Auditoria
 

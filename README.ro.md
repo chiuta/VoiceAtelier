@@ -82,7 +82,7 @@ Descarcă `index.html` și deschide-l în browser. Fonturile sunt incluse în fi
 
 ## Licență
 
-MIT — vezi fișierul LICENSE
+Apache-2.0 — vezi fișierul LICENSE
 
 ## Audit
 
@@ -94,4 +94,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-VoiceAtelier este un catalog și ghid într-un singur fișier HTML al vocilor neuronale gratuite pentru naratarea cărților audio, cu interfață în 16 limbi. Vocile Starter/Storyteller se redau local prin Web Speech API; fila „Toate limbile” trimite textul-probă și numele vocii către releul alexio.tf/tts pentru a obține audio MP3. Setările (limba, tema) se păstrează în localStorage. Licență MIT.
+VoiceAtelier este un catalog și ghid într-un singur fișier HTML al vocilor neuronale gratuite pentru naratarea cărților audio, cu interfață în 16 limbi. Vocile Starter/Storyteller se redau local prin Web Speech API; fila „Toate limbile” trimite textul-probă și numele vocii către releul alexio.tf/tts pentru a obține audio MP3. Setările (limba, tema) se păstrează în localStorage. Licență Apache-2.0.

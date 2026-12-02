@@ -76,7 +76,7 @@ Scarica `index.html` e aprilo nel browser. I font sono inclusi nel file. Le sche
 
 ## Licenza
 
-MIT — vedi il file LICENSE
+Apache-2.0 — vedi il file LICENSE
 
 ## Audit
 

@@ -76,7 +76,7 @@ Descarga `index.html` y ábrelo en el navegador. Las fuentes están incluidas en
 
 ## Licencia
 
-MIT — véase el archivo LICENSE
+Apache-2.0 — véase el archivo LICENSE
 
 ## Auditoría
 

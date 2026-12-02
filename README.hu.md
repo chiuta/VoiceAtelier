@@ -76,7 +76,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg a böngészőben. A betűtípus
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt
+Apache-2.0 — lásd a LICENSE fájlt
 
 ## Audit
 

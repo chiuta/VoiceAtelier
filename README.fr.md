@@ -76,7 +76,7 @@ Téléchargez `index.html` et ouvrez-le dans le navigateur. Les polices sont inc
 
 ## Licence
 
-MIT — voir le fichier LICENSE
+Apache-2.0 — voir le fichier LICENSE
 
 ## Audit
 
