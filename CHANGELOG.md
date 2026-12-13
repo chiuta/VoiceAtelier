@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## Nelansat (claude/improve-2026-12)
+
+- Căutare în liste (voci și limbi): ignoră diacriticele și majusculele, acceptă mai multe cuvinte în orice ordine, include numele limbii în limba interfeței (ex. «romana», «ceha»); redesenare o singură dată după pauza de tastare; numele limbilor sunt memorate (mai puține apeluri Intl). Test nou: `tests/search.test.mjs`.
+
 ## 2.2.5 — 2026-12-13
 
 - SEO: canonical către domeniul propriu, Open Graph/Twitter, JSON-LD WebApplication, robots.txt, sitemap.xml; PromptVault/TranslateHub/VoiceAtelier: hreflang și JSON-LD aliniate la domeniul real.

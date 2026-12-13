@@ -23,8 +23,8 @@
   "storageKeys": [
     "va_endpoint"
   ],
-  "sizeBytes": 1267858,
-  "sha256": "b82a1f36f74a218987d0c079ad2e2fe5e267ea3abeb2f8b140bbea242ac47f2b",
+  "sizeBytes": 1268463,
+  "sha256": "b75a58b31b36688a75234f0437797d1838578e5705302bff9fda26e0c4e76ff0",
   "csp": {
     "present": true,
     "directives": {
@@ -80,7 +80,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
