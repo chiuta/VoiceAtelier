@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voiceatelier.chiuta.ro/sitemap.xml
