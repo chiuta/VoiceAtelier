@@ -23,8 +23,8 @@
   "storageKeys": [
     "va_endpoint"
   ],
-  "sizeBytes": 1297262,
-  "sha256": "fbad32640ad9e6e93be3afdad035a3d623272f68ea25d3f77770e5c83180f7b7",
+  "sizeBytes": 1297450,
+  "sha256": "5ba96350783fd264730132904d4b620396f01bdc27c7b1955afb40eeca4b22c0",
   "csp": {
     "present": true,
     "directives": {
@@ -100,5 +100,16 @@
       "history"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 26,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
