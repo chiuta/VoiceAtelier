@@ -23,8 +23,8 @@
   "storageKeys": [
     "va_endpoint"
   ],
-  "sizeBytes": 1299065,
-  "sha256": "f6c2129539332df525b8c93b373b6a2ae0dc106759a2c61d02022f78f7e4e6d6",
+  "sizeBytes": 1301503,
+  "sha256": "6478341b9fa16a26583f3246120c704740c4227d9b3edf5e13b4ee7c6f8fa6b8",
   "csp": {
     "present": true,
     "directives": {
@@ -37,7 +37,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' blob: sha256×7",
+      "script-src": "'self' blob: sha256×8",
       "connect-src": "'self' https://alexio.tf",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
