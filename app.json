@@ -23,8 +23,8 @@
   "storageKeys": [
     "va_endpoint"
   ],
-  "sizeBytes": 1301503,
-  "sha256": "6478341b9fa16a26583f3246120c704740c4227d9b3edf5e13b4ee7c6f8fa6b8",
+  "sizeBytes": 1302824,
+  "sha256": "dcb208fbe9b23350d89e2cbcb884e9b79079b72329049647cf9012388e6c4fcf",
   "csp": {
     "present": true,
     "directives": {
