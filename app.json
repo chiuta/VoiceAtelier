@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "voiceatelier",
   "name": "VoiceAtelier — Voci gratuite pentru audiobook",
-  "version": "2.2.5",
-  "updated": "2026-12-13",
+  "version": "2.3.0",
+  "updated": "2026-12-26",
   "description": "427 voci neurale gratuite în 141 de limbi pentru audiobook. Catalog edge-tts și unelte profesionale, direct în browser.",
   "egress": [
     {
@@ -23,8 +23,8 @@
   "storageKeys": [
     "va_endpoint"
   ],
-  "sizeBytes": 1307818,
-  "sha256": "993291e0717fd2347a2062f7ddc4e109a1be8798e9fbe0c2effa1f23e31ce29d",
+  "sizeBytes": 1308497,
+  "sha256": "128d185c7addf409402b9c7183e9d6527e6ca0ad0385989a0f4167a7fcf96f75",
   "csp": {
     "present": true,
     "directives": {
